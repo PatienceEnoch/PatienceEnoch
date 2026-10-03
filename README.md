@@ -4,13 +4,13 @@
 
 # Ashley "Patience" Hopkins
 
-**Cloud & Network Engineering student · Linux · AWS · Python · Security aware networking**
+**Cloud & Network Engineering student · Network Automation · Python · Linux · AWS · Security-aware networking**
 
 I learn best by building things and then figuring out why they work or why they don't.
 
 I'm working through the AWS track of WGU's B.S. Cloud and Network Engineering program. Most of what sticks for me comes from hands on labs: setting something up, breaking it on purpose, looking at the evidence, and tracing the problem back to the source.
 
-Networking is where I feel most at home, but I also spend a lot of time in Linux, AWS, Python, automation, and security.
+Networking is where I feel most at home. I'm increasingly focused on using Python and automation to make network operations more repeatable, observable, and safe, while continuing to build depth in Linux, AWS, routing, and security.
 
 ## // WHERE IT STARTED
 
@@ -100,6 +100,14 @@ The next piece is replacing the simulated FedEx event with the real FedEx tracki
 
 [Read the project →](https://github.com/PatienceEnoch/shipment-tracker)
 
+## // NETWORK AUTOMATION
+
+I'm building Python skills around real networking problems rather than treating automation as a separate discipline.
+
+My current focus is on collecting network state, comparing changes, validating behavior, working with structured data, testing automation, and keeping remediation guarded and reversible. LastKnownGood is the clearest example of that direction today: it turns troubleshooting steps into a repeatable workflow while preserving evidence and rollback paths.
+
+As I progress through Python and CCNA material, I plan to keep adding small network-focused automation exercises and documenting what I learn.
+
 ## // FIELD NOTES
 
 ### [Ubuntu Virtual Network Lab](https://github.com/PatienceEnoch/Ubuntu-virtual-network-lab)
@@ -141,7 +149,7 @@ A few failures that taught me more than the clean builds did:
 | **Networking** | TCP/IP, IPv4, subnetting, DNS, DHCP, NAT, VLANs, routing, switching, firewalls, VPN troubleshooting, packet analysis |
 | **Linux & systems** | Ubuntu, systemd, Bash, SSH, NGINX, permissions, services, logging, virtualization, system troubleshooting |
 | **Cloud & infrastructure** | AWS, S3, CloudWatch, IAM, Terraform, Docker, infrastructure as code |
-| **Development & automation** | Python, FastAPI, SQLAlchemy, pytest, Ruff, Git, GitHub Actions, JSON, CLI tooling |
+| **Network automation & development** | Python, JSON, CLI tooling, state collection, validation, testing, FastAPI, pytest, Ruff, Git, GitHub Actions |
 | **Security** | Network visibility, access control, dependency auditing, evidence protection, secure by default design |
 
 ## // CREDENTIALS
@@ -154,9 +162,9 @@ A few failures that taught me more than the clean builds did:
 
 ## // CURRENT ROUTE
 
-Right now I'm spending most of my time on Cisco/CCNA concepts, Linux troubleshooting, AWS networking, Python automation, network observability, and defensive security.
+Right now I'm spending most of my time on Cisco/CCNA concepts, Linux troubleshooting, AWS networking, Python for network automation, network observability, and defensive security.
 
-I'm trying to get better at following a problem across layers instead of treating each tool as its own separate thing.
+I'm also deliberately strengthening my Python fundamentals so I can automate repetitive network work without losing the troubleshooting knowledge underneath it.
 
 ## // NEXT HOP
 
