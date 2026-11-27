@@ -28,6 +28,8 @@ I started this project because I wanted a better way to answer a simple troubles
 
 LastKnownGood captures a known good network state, watches for meaningful changes, and keeps enough evidence around to help explain what happened during a failure.
 
+In an isolated Docker lab, LastKnownGood diagnosed a missing default route and verified that approval-gated recovery restored the known-good route. [Validation record](https://github.com/PatienceEnoch/last-known-good/blob/main/docs/validation-status.md)
+
 Some of the pieces I've built into it so far:
 
 - local first troubleshooting
@@ -57,7 +59,7 @@ The repo includes the topology, route filters, commands to repeat the tests, and
 
 `BGP` · `FRRouting` · `Docker Compose` · `Linux` · `IPv4` · `Route filtering` · `Failover testing`
 
-[Read the project →](https://github.com/PatienceEnoch/mini-internet)
+[Failover comparison →](https://github.com/PatienceEnoch/mini-internet#timer-comparison-during-failure)
 
 ---
 
@@ -74,6 +76,20 @@ The finished lab survives reboot on both gateways and returns end to end traffic
 [Read the validation notes →](https://github.com/PatienceEnoch/Ubuntu-virtual-network-lab/blob/main/docs/local-site-to-site-ipsec-validation.md) · [AWS extension →](https://github.com/PatienceEnoch/Ubuntu-virtual-network-lab/blob/main/docs/hybrid-cloud-vpn.md)
 
 ---
+
+### [Software-Defined Networking Lab](https://github.com/PatienceEnoch/software-defined-networking-lab)
+
+I used Python and RESTCONF to deploy an OpenFlow drop rule through OpenDaylight. The switch counted five matching ICMP packets, and the PC2-to-PC1 ping recovered from 0/5 to 5/5 replies after rollback.
+
+[Firewall test and rollback](https://github.com/PatienceEnoch/software-defined-networking-lab#policy-and-results)
+
+### [Tiny CNI](https://github.com/PatienceEnoch/tiny-cni)
+
+I built a Python tool that connects Linux network namespaces through veth pairs and a bridge, assigns IPv4 addresses, and checks endpoint health. In the lab, a namespace resolved DNS and completed an HTTPS request with HTTP/2 200.
+
+[Development lab results](https://github.com/PatienceEnoch/tiny-cni#checked-in-the-development-lab)
+
+## // SUPPORTING PROJECTS
 
 ### [Shipment Tracker](https://github.com/PatienceEnoch/shipment-tracker)
 
