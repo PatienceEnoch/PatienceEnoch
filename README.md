@@ -10,7 +10,7 @@ I learn best by building things and then figuring out why they work or why they 
 
 I'm working through the AWS track of WGU's B.S. Cloud and Network Engineering program. Most of what sticks for me comes from hands on labs: setting something up, breaking it on purpose, looking at the evidence, and tracing the problem back to the source.
 
-Networking is where I feel most at home. I'm increasingly focused on using Python and automation to make network operations more repeatable, observable, and safe, while continuing to build depth in Linux, AWS, routing, and security.
+Networking and automation is where I feel most at home. 
 
 ## // WHERE IT STARTED
 
